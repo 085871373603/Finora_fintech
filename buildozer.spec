@@ -15,6 +15,7 @@ android.minapi = 24
 android.archs = arm64-v8a, armeabi-v7a
 android.ndk = 28c
 android.private_storage = True
+android.accept_sdk_license = True
 p4a.bootstrap = sdl2
 
 [buildozer]
